@@ -104,5 +104,7 @@ plt.subplot(122);plt.imshow(faceWithGlassesArithmetic[:,:,::-1]);plt.title("With
 
 ![WhatsApp Image 2025-09-24 at 13 50 31_234c379e](https://github.com/user-attachments/assets/6966d88b-2e89-459f-a3ce-5e327b3e00ef)
 
+## Result:
+
 
 
